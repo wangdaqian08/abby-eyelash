@@ -1,7 +1,11 @@
 {
   "groups": {
     "face": [
+      "u-u4ac93klay",
+      "u-jc1h21ytp6",
+      "u-2oj1aggzd5",
       "u-re3s2oqaf6",
+      "u-9rwe77upf5",
       "u-4p120tfa22",
       "u-agtd2qkfqp",
       "u-7ole7as5cq",
@@ -9,8 +13,7 @@
       "u-o454d6j065",
       "u-1jez2cqn1s",
       "styled-half-face",
-      "selfie",
-      "face-smile"
+      "selfie"
     ],
     "lash-extensions/classic-natural": [
       "u-jpmxel15kq",
@@ -383,6 +386,26 @@
       "dir": "lash",
       "ratio": "3:4",
       "where": "face"
+    },
+    "u-2oj1aggzd5": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
+    },
+    "u-9rwe77upf5": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
+    },
+    "u-jc1h21ytp6": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
+    },
+    "u-u4ac93klay": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
     }
   },
   "labels": {
@@ -397,12 +420,20 @@
     "u-a97i85j4a7": "look:fairy",
     "u-1jez2cqn1s": "option:lash-extensions/styled",
     "u-4p120tfa22": "option:lash-extensions/styled",
-    "u-re3s2oqaf6": "option:lash-extensions/hybrid-full"
+    "u-re3s2oqaf6": "option:lash-extensions/hybrid-full",
+    "u-u4ac93klay": "option:lash-extensions/styled",
+    "u-jc1h21ytp6": "option:lash-extensions/styled",
+    "u-2oj1aggzd5": "option:lash-extensions/classic-natural",
+    "u-9rwe77upf5": "option:lash-extensions/styled"
   },
   "names": {},
   "alts": {},
   "numbers": {
+    "u-u4ac93klay": "lash-extensions-styled-24",
+    "u-jc1h21ytp6": "lash-extensions-styled-25",
+    "u-2oj1aggzd5": "lash-extensions-classic-natural-8",
     "u-re3s2oqaf6": "lash-extensions-hybrid-full-8",
+    "u-9rwe77upf5": "lash-extensions-styled-26",
     "u-4p120tfa22": "lash-extensions-styled-23",
     "u-agtd2qkfqp": "lash-extensions-classic-natural-1",
     "u-7ole7as5cq": "lash-extensions-hybrid-full-1",
@@ -411,7 +442,6 @@
     "u-1jez2cqn1s": "lash-extensions-styled-20",
     "styled-half-face": "lash-extensions-classic-full-1",
     "selfie": "lash-extensions-styled-2",
-    "face-smile": "lash-extensions-1",
     "u-jpmxel15kq": "lash-extensions-classic-natural-7",
     "classic-natural-2": "lash-extensions-classic-natural-3",
     "classic-natural-colour": "lash-extensions-classic-natural-4",
@@ -508,9 +538,9 @@
     "brow-6863": "powder-brows-2"
   },
   "counters": {
-    "lash-extensions-classic-natural": 7,
+    "lash-extensions-classic-natural": 8,
     "lash-extensions-hybrid-full": 8,
-    "lash-extensions-styled": 23,
+    "lash-extensions-styled": 26,
     "lash-extensions-classic-full": 6,
     "lash-extensions": 3,
     "gel-nails-solid": 6,
