@@ -24,7 +24,7 @@ const en = {
   hours: 'Opening hours',
   phone: 'SMS / WhatsApp',
   wechat: 'WeChat',
-  findUs: 'The exact address is sent when your booking is confirmed.',
+  findUs: 'About 350 m (a 5-minute walk) from Burwood station. The exact address is sent when your booking is confirmed.', // short form; the route is in common.ts (contact.findUs)
   map: 'Open in Google Maps',
   review: 'Leave us a review on Google',
   relatedEyebrow: 'More services',
@@ -64,7 +64,7 @@ const zh: Strings = {
   hours: '营业时间',
   phone: '短信 / WhatsApp',
   wechat: '微信',
-  findUs: '确认预约时会把详细地址发给你。',
+  findUs: '距宝活火车站（Burwood station）约 350 米，步行约 5 分钟。确认预约时会把详细地址发给你。',
   map: '在 Google 地图中打开',
   review: '在 Google 上给我们留下评价',
   relatedEyebrow: '更多项目',
