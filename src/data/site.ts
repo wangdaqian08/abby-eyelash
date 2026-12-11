@@ -4,15 +4,15 @@
 export const site = {
   name: 'Abby Eyelashes',
   owner: 'Abby',
-  // Home studio: street name only, never the house number (Abby sends it when confirming). Must match Google Business Profile.
+  // Home studio: street address only, never the unit number (Abby sends it when confirming). Must match Google Business Profile.
   address: {
-    street: 'Burwood Rd',
+    street: '31 Belmore St',
     locality: 'Burwood',
     region: 'NSW',
     postcode: '2134',
     country: 'AU',
   },
-  geo: { lat: -33.8774, lng: 151.1036 }, // deliberately approximate (Burwood centre) so the home studio can't be pinpointed
+  geo: { lat: -33.87832, lng: 151.10237 }, // OpenStreetMap Nominatim, building at 27-31 Belmore Street (way 566226262), read 2026-12-11
   // Texts and WhatsApp only — Abby doesn't take calls, so links open SMS/WhatsApp, never tel:.
   phone: '+61 457 058 649', // E.164
   phoneDisplay: '0457 058 649',
@@ -37,7 +37,7 @@ export const site = {
   ] as { day: number; open: string; close: string; nth?: number }[],
   social: {
     instagram: 'https://www.instagram.com/a.b_flora/',
-    xiaohongshu: 'https://www.xiaohongshu.com/user/profile/6a0a7b10000000000d035c02' as string, // empty hides it
+    xiaohongshu: 'https://www.rednote.com/user/profile/6a0a7b10000000000d035c02' as string, // empty hides it
     threads: 'https://www.threads.com/@abby83921' as string, // empty hides it
     wechatId: 'AB_Flora',
   },
