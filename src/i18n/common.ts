@@ -134,7 +134,7 @@ const en = {
     address: 'Address',
     phone: 'SMS / WhatsApp',
     email: 'Email',
-    findUs: 'About a 5-minute walk from Burwood station. The exact address is sent when your booking is confirmed.',
+    findUs: 'The exact address is sent when your booking is confirmed.',
     byAppointment: 'By appointment only — Abby works on her own, so please book ahead. Please text rather than call (SMS or WhatsApp): if a call goes unanswered, she’s with a client and will text you back as soon as she can.',
     lastStart: 'Hours are booking times: the last appointment starts at {time}.',
     openMaps: 'Open in Google Maps',
@@ -275,7 +275,7 @@ const zh: Strings = {
     address: '地址',
     phone: '短信 / WhatsApp',
     email: '邮箱',
-    findUs: '从宝活火车站（Burwood station）步行约 5 分钟。确认预约时会把详细地址发给你。',
+    findUs: '确认预约时会把详细地址发给你。',
     byAppointment: '仅限预约 —— Abby 一人工作，请提前预约。联系请尽量发短信或 WhatsApp，不要直接打电话；如果来电没有接听，多半是正在为客人服务，她会稍后用短信回复你。',
     lastStart: '以上为可预约时间，最晚 {time} 开始。',
     openMaps: '在 Google 地图中打开',
@@ -371,7 +371,7 @@ export const homeFaq = byLang<{ q: string; a: string }[]>({
     },
     {
       q: 'Where is the studio?',
-      a: 'Abby Eyelashes is a home studio on {address}, about a 5-minute walk from Burwood station. The exact address is sent when your booking is confirmed.',
+      a: 'Abby Eyelashes is a home studio at {address}. The exact address is sent when your booking is confirmed.',
     },
     {
       q: 'What happens at my first visit?',
@@ -409,7 +409,7 @@ export const homeFaq = byLang<{ q: string; a: string }[]>({
     },
     {
       q: '工作室在哪里？',
-      a: 'Abby Eyelashes 是位于 {address} 的家庭工作室，从宝活火车站（Burwood station）步行约 5 分钟。确认预约时会把详细地址发给你。',
+      a: 'Abby Eyelashes 是位于 {address} 的家庭工作室。确认预约时会把详细地址发给你。',
     },
     {
       q: '第一次去需要注意什么？',
