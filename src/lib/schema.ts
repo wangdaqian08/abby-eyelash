@@ -4,6 +4,7 @@ import { site } from '../data/site.ts';
 import { headline, services, type Lang, type Service } from '../data/services.ts';
 import { HREFLANG, localePath, neutralPath } from './i18n.ts';
 import { common } from '../i18n/common.ts';
+import { serviceStrings } from '../i18n/service.ts';
 
 type Node = Record<string, unknown>;
 const BIZ_TYPE = ['BeautySalon', 'NailSalon'];
@@ -86,7 +87,7 @@ export function businessNode(base: string | URL, lang: Lang, image: string): Nod
     url: abs(base, localePath(lang, '/')),
     image,
     telephone: site.phone.replace(/[^\d+]/g, ''),
-    description: `${common[lang].contact.byAppointment} ${common[lang].contact.findUs}`, // same sentences as the visible contact block
+    description: `${common[lang].contact.byAppointment} ${serviceStrings[lang].findUs}`, // visible sentences; the short "find us" line, without the route
     ...(email && { email }),
     address: {
       '@type': 'PostalAddress',
