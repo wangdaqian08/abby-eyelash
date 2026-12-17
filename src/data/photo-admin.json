@@ -1,9 +1,11 @@
 {
   "groups": {
     "face": [
+      "u-6diyndoxh3",
       "u-u4ac93klay",
       "u-jc1h21ytp6",
       "u-2oj1aggzd5",
+      "u-blm03p92mh",
       "u-re3s2oqaf6",
       "u-9rwe77upf5",
       "u-4p120tfa22",
@@ -406,6 +408,16 @@
       "dir": "lash",
       "ratio": "3:4",
       "where": "face"
+    },
+    "u-blm03p92mh": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
+    },
+    "u-6diyndoxh3": {
+      "dir": "lash",
+      "ratio": "3:4",
+      "where": "face"
     }
   },
   "labels": {
@@ -424,14 +436,18 @@
     "u-u4ac93klay": "option:lash-extensions/styled",
     "u-jc1h21ytp6": "option:lash-extensions/styled",
     "u-2oj1aggzd5": "option:lash-extensions/classic-natural",
-    "u-9rwe77upf5": "option:lash-extensions/styled"
+    "u-9rwe77upf5": "option:lash-extensions/styled",
+    "u-6diyndoxh3": "option:lash-extensions/classic-full",
+    "u-blm03p92mh": "option:lash-extensions/classic-full"
   },
   "names": {},
   "alts": {},
   "numbers": {
+    "u-6diyndoxh3": "lash-extensions-classic-full-7",
     "u-u4ac93klay": "lash-extensions-styled-24",
     "u-jc1h21ytp6": "lash-extensions-styled-25",
     "u-2oj1aggzd5": "lash-extensions-classic-natural-8",
+    "u-blm03p92mh": "lash-extensions-classic-full-8",
     "u-re3s2oqaf6": "lash-extensions-hybrid-full-8",
     "u-9rwe77upf5": "lash-extensions-styled-26",
     "u-4p120tfa22": "lash-extensions-styled-23",
@@ -541,7 +557,7 @@
     "lash-extensions-classic-natural": 8,
     "lash-extensions-hybrid-full": 8,
     "lash-extensions-styled": 26,
-    "lash-extensions-classic-full": 6,
+    "lash-extensions-classic-full": 8,
     "lash-extensions": 3,
     "gel-nails-solid": 6,
     "gel-nails-cat-eye": 2,
