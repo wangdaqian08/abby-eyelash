@@ -50,7 +50,7 @@ test('an upload is a photo with a generated alt; a place override wins and drops
   d.groups['lash-extensions/styled'].push('u-abcdefghij'); d.labels['u-abcdefghij'] = 'look:mermaid';
   assert.deepEqual({ en: uploadAlt('u-abcdefghij', u, d).en, zh: uploadAlt('u-abcdefghij', u, d).zh }, { en: 'Mermaid – lash extensions by Abby, Burwood', zh: '人鱼，Abby 嫁接睫毛，Burwood' });
   delete d.labels['u-abcdefghij'];
-  assert.equal(uploadAlt('u-abcdefghij', u, d).en, 'Styled set – lash extensions by Abby, Burwood');
+  assert.equal(uploadAlt('u-abcdefghij', u, d).en, 'Signature set – lash extensions by Abby, Burwood');
   assert.deepEqual({ ...uploadAlt('u-0000000000', { dir: 'nails', ratio: '3:4', where: 'page:gel-nails:hero' }, d) }, { en: 'Gel Nails by Abby, Burwood', zh: 'Abby 凝胶美甲，Burwood' }); // the service once
   // the noun is the photo's service, not its folder: a lash lift is not lash extensions
   d.groups['lash-lift/keratin-lift'].push('u-1111111111');
