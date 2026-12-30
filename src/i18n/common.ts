@@ -50,7 +50,7 @@ const en = {
     accent: 'one lash at a time',
     titleB: 'in Burwood.',
     // {name} {suburb} {region} {postcode} {owner} are filled from site.ts
-    body: '{name} is {owner}’s lash studio in {suburb} {region} {postcode}, Sydney. Japanese classic and hybrid eyelash extensions, keratin lash lifts and infills, plus powder brows and gel nails — every appointment is done by {owner} herself.',
+    body: '{name} is {owner}’s lash studio in {suburb} {region} {postcode}, Sydney. Classic and hybrid eyelash extensions, keratin lash lifts and infills, plus powder brows and gel nails — every appointment is done by {owner} herself.',
     book: 'Book lashes',
     services: 'Our services',
     rating: 'Google reviews',

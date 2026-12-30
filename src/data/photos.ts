@@ -32,8 +32,8 @@ const brow = (n: string, source: string, en: string, zh: string, extra: Extra = 
 const aiLash = (id: string, source: string, en: string, zh: string): Photo =>
   ({ id, dir: 'lash', source, ratio: 'original', alt: { en: `AI-generated illustration, not a real client: ${en}`, zh: `AI 生成示意图，非真实客人：${zh}` } });
 export const photos: Photo[] = [
-  lash('classic-natural', '睫毛/单根自然.jpg', 'Japanese classic natural lash extensions on a brown eye, Burwood', '棕色眼睛上的日式单根自然款嫁接睫毛，细密整齐，Burwood'),
-  lash('classic-full-bottom', '睫毛/单根浓+下睫毛.JPG', 'Japanese classic full lash extensions with dense bottom lashes on a brown eye, Burwood', '棕色眼睛上的日式单根浓密款嫁接睫毛，搭配浓密下睫毛，Burwood'),
+  lash('classic-natural', '睫毛/单根自然.jpg', 'Classic natural lash extensions on a brown eye, Burwood', '棕色眼睛上的日式单根自然款嫁接睫毛，细密整齐，Burwood'),
+  lash('classic-full-bottom', '睫毛/单根浓+下睫毛.JPG', 'Classic full lash extensions with dense bottom lashes on a brown eye, Burwood', '棕色眼睛上的日式单根浓密款嫁接睫毛，搭配浓密下睫毛，Burwood'),
   lash('hybrid-natural', '睫毛/轻盈-自然.jpg', 'Light hybrid natural lash extensions with soft fanned tips on a grey-green eye, Burwood', '灰绿色眼睛上的开花轻盈自然款嫁接睫毛，睫毛尖柔和散开，Burwood'),
   // Not used: 开花-浓密-整脸.jpg looks AI-made (owner, 2026-11-08). Only real client work goes in the gallery.
   // Half-face portrait: a 4:3 crop would shrink it to an eye close-up, so it stays portrait (lash-extensions hero).
@@ -46,13 +46,13 @@ export const photos: Photo[] = [
   lash('styled-liner', '睫毛/造型款-眼线加浓.JPG', 'Liner-effect thickened styled lash set, dense and dark along the lash line, on a blue-grey eye', '蓝灰色眼睛上的眼线加浓造型款嫁接睫毛，睫毛根部浓黑如眼线'),
   lash('styled-liner-2', '睫毛/造型款-眼线加浓2.JPG', 'Liner-effect thickened styled lash set with dense lashes and defined brows, brown eye', '棕色眼睛上的眼线加浓造型款嫁接睫毛，睫毛浓密，眉形清晰'),
   lash('styled-liner-bottom', '睫毛/造型款-眼线加浓+下睫毛.JPG', 'Liner-effect styled lash set with dense top and bottom lashes on a dark brown eye', '深棕色眼睛上的眼线加浓造型款嫁接睫毛，上下睫毛浓密', { box: { left: 0.08, top: 0.56, width: 0.68, height: 0.44 } }),
-  lash('styled-sunflower', '睫毛/造型款-太阳花+下睫毛.JPG', 'Sunflower styled lash set with radiating long lashes and bottom lashes', '太阳花造型款嫁接睫毛，长睫毛向外放射，搭配下睫毛'),
-  lash('styled-pompom', '睫毛/造型款-小绒花+下睫毛.JPG', 'Little pompom styled lash set with long, spiky wispy lashes, worn with a lilac face mask', '戴着淡紫色口罩的客人，小绒花造型款嫁接睫毛，睫毛纤长尖翘'),
+  lash('styled-sunflower', '睫毛/造型款-太阳花+下睫毛.JPG', 'Sunburst styled lash set with radiating long lashes and bottom lashes', '太阳花造型款嫁接睫毛，长睫毛向外放射，搭配下睫毛'),
+  lash('styled-pompom', '睫毛/造型款-小绒花+下睫毛.JPG', 'Spiky styled lash set with long, wispy lashes, worn with a lilac face mask', '戴着淡紫色口罩的客人，小绒花造型款嫁接睫毛，睫毛纤长尖翘'),
   lash('styled-bottom', '睫毛/造型款+下睫毛.jpg', 'Styled lash set with long, flared top lashes and bottom lashes', '造型款嫁接睫毛，上睫毛纤长向外散开，搭配下睫毛', { box: { left: 0.02, top: 0.55, width: 0.86, height: 0.45 } }),
   lash('styled-bottom-2', '睫毛/造型款+下睫毛2.JPG', 'Styled lash set with spiky, dark top lashes and defined bottom lashes on a brown eye', '棕色眼睛上的造型款嫁接睫毛，上睫毛浓黑尖翘，下睫毛分明'),
   lash('styled-close', '睫毛/造型款.JPG', 'Close-up of a styled lash set with long, dark, criss-crossed lashes on a green-brown eye', '绿棕色眼睛上的造型款嫁接睫毛特写，睫毛浓黑纤长、交错有致'),
-  lash('classic-natural-2', '睫毛/单根自然2.JPG', 'Japanese classic natural lash extensions, fine and separated, on an amber eye, Burwood', '琥珀色眼睛上的日式单根自然款嫁接睫毛，根根分明，Burwood'),
-  lash('classic-natural-colour', '睫毛/单根自然+彩色+下睫毛.JPG', 'Japanese classic natural lash extensions with blue colour accents at the outer corner and bottom lashes', '日式单根自然款嫁接睫毛，眼尾点缀蓝色彩色睫毛，搭配下睫毛'),
+  lash('classic-natural-2', '睫毛/单根自然2.JPG', 'Classic natural lash extensions, fine and separated, on an amber eye, Burwood', '琥珀色眼睛上的日式单根自然款嫁接睫毛，根根分明，Burwood'),
+  lash('classic-natural-colour', '睫毛/单根自然+彩色+下睫毛.JPG', 'Classic natural lash extensions with blue colour accents at the outer corner and bottom lashes', '日式单根自然款嫁接睫毛，眼尾点缀蓝色彩色睫毛，搭配下睫毛'),
   lash('hybrid-full-eye', '睫毛/开花-浓密.JPG', 'Dense, fluffy hybrid full lash extensions on a brown eye, Burwood', '棕色眼睛上的开花浓密款嫁接睫毛，蓬松浓密，Burwood'),
   lash('hybrid-full-2', '睫毛/开花-浓密2.JPG', 'Hybrid full lash extensions with soft fanned volume on a hazel eye', '榛色眼睛上的开花浓密款嫁接睫毛，开花柔和饱满'),
   lash('hybrid-full-bottom', '睫毛/开花-浓密+下睫毛.JPG', 'Hybrid full lash extensions with bottom lashes on a dark brown eye', '深棕色眼睛上的开花浓密款嫁接睫毛，搭配下睫毛'),
@@ -171,14 +171,14 @@ const legacyLooks: Record<string, L10n> = {
   'styled-layered': { en: 'Layered classic', zh: '单根层次' },
   'styled-mermaid': { en: 'Mermaid', zh: '人鱼' },
   'styled-manga': { en: 'Manga', zh: '漫画' },
-  'styled-liner': { en: 'Liner thickened', zh: '眼线加浓' },
-  'styled-liner-2': { en: 'Liner thickened II', zh: '眼线加浓 2' },
-  'styled-liner-bottom': { en: 'Liner thickened + bottom lashes', zh: '眼线加浓 + 下睫毛' },
-  'styled-sunflower': { en: 'Sunflower + bottom lashes', zh: '太阳花 + 下睫毛' },
-  'styled-pompom': { en: 'Little pompom + bottom lashes', zh: '小绒花 + 下睫毛' },
-  'styled-bottom': { en: 'Styled + bottom lashes', zh: '造型款 + 下睫毛' },
-  'styled-bottom-2': { en: 'Styled + bottom lashes II', zh: '造型款 + 下睫毛 2' },
-  'styled-close': { en: 'Styled close-up', zh: '造型款特写' },
+  'styled-liner': { en: 'Eyeliner effect', zh: '眼线加浓' },
+  'styled-liner-2': { en: 'Eyeliner effect 2', zh: '眼线加浓 2' },
+  'styled-liner-bottom': { en: 'Eyeliner effect + lower lashes', zh: '眼线加浓 + 下睫毛' },
+  'styled-sunflower': { en: 'Sunburst + lower lashes', zh: '太阳花 + 下睫毛' },
+  'styled-pompom': { en: 'Spiky + lower lashes', zh: '小绒花 + 下睫毛' },
+  'styled-bottom': { en: 'Signature + lower lashes', zh: '造型款 + 下睫毛' },
+  'styled-bottom-2': { en: 'Signature + lower lashes 2', zh: '造型款 + 下睫毛 2' },
+  'styled-close': { en: 'Signature – close-up', zh: '造型款特写' },
 };
 const serviceOf = (id: string) => services.find((s) => s.id === id)!;
 // 定制款 alone says nothing: a hand-painted photo is named by its service.
@@ -191,7 +191,7 @@ const styles = (serviceId: string) => mainOptions(serviceOf(serviceId)).filter((
 export const adminLabels: { key: string; group: string; name: L10n }[] = [
   ...styles('lash-extensions').map((o) => ({ key: `option:lash-extensions/${o.id}`, group: 'face', name: o.name as L10n })),
   ...([['fairy', legacyLooks['styled-fairy']], ['layered', legacyLooks['styled-layered']], ['mermaid', legacyLooks['styled-mermaid']], ['manga', legacyLooks['styled-manga']],
-    ['liner', legacyLooks['styled-liner']], ['sunflower', { en: 'Sunflower', zh: '太阳花' }], ['pompom', { en: 'Little pompom', zh: '小绒花' }]] as const)
+    ['liner', legacyLooks['styled-liner']], ['sunflower', { en: 'Sunburst', zh: '太阳花' }], ['pompom', { en: 'Spiky', zh: '小绒花' }]] as const)
     .map(([id, name]) => ({ key: `look:${id}`, group: 'lash-extensions/styled', name: name as L10n })),
 ];
 /** The look name of a styled-set photo: the one chosen in the admin, else the name it had before the admin existed. */

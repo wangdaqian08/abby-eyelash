@@ -87,17 +87,17 @@ const content: Record<string, { en: ServiceContent; zh: ServiceContent }> = {
   [L]: {
     en: {
       title: 'Eyelash Extensions in Burwood | Abby Eyelashes',
-      description: `Japanese classic and hybrid eyelash extensions by Abby in Burwood NSW. Full sets from ${$(L, 'classic-natural')}, infills from ${opt(L, 'infill-2w').pct}% of your last price. Aftercare and allergy advice.`,
+      description: `Classic and hybrid eyelash extensions by Abby in Burwood NSW. Full sets from ${$(L, 'classic-natural')}, infills from ${opt(L, 'infill-2w').pct}% of your last price. Aftercare and allergy advice.`,
       h1: ['Eyelash extensions ', 'in Burwood.'],
-      intro: `Eyelash extensions are single synthetic lashes bonded one at a time to your natural lashes with a cosmetic adhesive. At Abby Eyelashes in Burwood NSW 2134, a Japanese classic set is ${$(L, 'classic-natural')} natural or ${$(L, 'classic-full')} full (about ${span(L, 'classic-natural', 'classic-full')} minutes), and a hybrid set is ${$(L, 'hybrid-natural')} natural or ${$(L, 'hybrid-full')} full. Each extension lasts as long as the natural lash it sits on, so most clients book an infill every 2–3 weeks; the price depends on how soon you come back.`,
+      intro: `Eyelash extensions are single synthetic lashes bonded one at a time to your natural lashes with a cosmetic adhesive. At Abby Eyelashes in Burwood NSW 2134, a classic set is ${$(L, 'classic-natural')} natural or ${$(L, 'classic-full')} full (about ${span(L, 'classic-natural', 'classic-full')} minutes), and a hybrid set is ${$(L, 'hybrid-natural')} natural or ${$(L, 'hybrid-full')} full. Each extension lasts as long as the natural lash it sits on, so most clients book an infill every 2–3 weeks; the price depends on how soon you come back.`,
       sections: [
         {
           h2: ['Classic, hybrid or styled: ', 'which suits you?'],
           list: [
-            `<strong>Japanese classic</strong>: one extension on each natural lash. A defined, mascara-like look that suits you if you have plenty of healthy natural lashes.`,
+            `<strong>Classic</strong>: one extension on each natural lash. A defined, mascara-like look that suits you if you have plenty of healthy natural lashes.`,
             `<strong>Hybrid</strong>: ultra-fine 0.07 mm lashes, hand-made into fans for a fluffy, airy look.`,
             `<strong>Natural or full</strong>: both styles come in a natural or a fuller density.`,
-            `<strong>Styled set</strong> (from ${$(L, 'styled')}): a custom shape designed with you. <strong>Bottom lashes</strong> can be added (${$(L, 'bottom-natural')} natural, ${$(L, 'bottom-full')} full).`,
+            `<strong>Signature set</strong> (from ${$(L, 'styled')}): a custom shape designed with you. <strong>Lower lashes</strong> can be added (${$(L, 'bottom-natural')} natural, ${$(L, 'bottom-full')} full).`,
           ],
           after: [
             `Abby matches length, curl and thickness to your natural lashes and eye shape, so the set is never too heavy for the lash carrying it.`, // OWNER-REVIEW

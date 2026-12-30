@@ -30,7 +30,7 @@ const en = {
   relatedEyebrow: 'More services',
   relatedTitle: ['Also at ', 'Abby Eyelashes.'] as [string, string],
   ctaTitle: ['Ready when ', 'you are.'] as [string, string],
-  styledTitle: 'Styled sets, ',
+  styledTitle: 'Signature sets, ',
   styledAccent: 'twelve ways.',
   guideTitle: 'Natural or full? ',
   guideAccent: 'A rough guide.',

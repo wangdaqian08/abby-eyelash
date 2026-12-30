@@ -51,8 +51,8 @@ type Draft = Omit<Service, 'updated' | 'options' | 'name' | 'summary'> & {
 };
 
 const FULL_SET = { en: 'Full sets', zh: '全套' };
-const BOTTOM = { en: 'Bottom lashes', zh: '下睫毛' };
-const INFILL = { en: 'Top-lash infill', zh: '上睫毛回补' };
+const BOTTOM = { en: 'Lower lashes', zh: '下睫毛' };
+const INFILL = { en: 'Infills', zh: '上睫毛回补' };
 const REMOVAL = { en: 'Removal', zh: '卸睫毛' };
 // Nail extensions: one per-nail add-on offered with every nail design, priced once in prices.csv.
 const EXTENSION = {
@@ -68,21 +68,21 @@ const EXTENSION = {
 const drafts: Draft[] = [
   {
     id: 'lash-extensions',
-    summary: { en: 'Japanese classic and hybrid sets, natural or full, individually applied by Abby.', zh: '日式单根与开花/轻盈款，自然或浓密，Abby 逐根嫁接。' },
+    summary: { en: 'Classic and hybrid sets, natural or full, individually applied by Abby.', zh: '日式单根与开花/轻盈款，自然或浓密，Abby 逐根嫁接。' },
     slug: 'eyelash-extensions-burwood',
     name: { en: 'Eyelash Extensions', zh: '嫁接睫毛' },
     options: [
-      { id: 'classic-natural', name: { en: 'Japanese classic – natural', zh: '日式单根 · 自然' }, group: FULL_SET },
-      { id: 'classic-full', name: { en: 'Japanese classic – full', zh: '日式单根 · 浓密' }, group: FULL_SET },
+      { id: 'classic-natural', name: { en: 'Classic – natural', zh: '日式单根 · 自然' }, group: FULL_SET },
+      { id: 'classic-full', name: { en: 'Classic – full', zh: '日式单根 · 浓密' }, group: FULL_SET },
       { id: 'hybrid-natural', name: { en: 'Hybrid – natural', zh: '开花 / 轻盈 · 自然' }, group: FULL_SET },
       { id: 'hybrid-full', name: { en: 'Hybrid – full', zh: '开花 / 轻盈 · 浓密' }, group: FULL_SET },
-      { id: 'styled', name: { en: 'Styled set', zh: '造型款' }, group: FULL_SET },
-      { id: 'bottom-natural', name: { en: 'Bottom lashes – natural', zh: '下睫毛 · 自然' }, extra: true, group: BOTTOM, addon: true },
-      { id: 'bottom-full', name: { en: 'Bottom lashes – full', zh: '下睫毛 · 浓密' }, extra: true, group: BOTTOM, addon: true },
-      { id: 'infill-2w', name: { en: 'Infill – within 2 weeks', zh: '回补 · 2 周内' }, extra: true, group: INFILL, noRemoval: true },
-      { id: 'infill-3w', name: { en: 'Infill – within 3 weeks', zh: '回补 · 3 周内' }, extra: true, group: INFILL, noRemoval: true },
-      { id: 'infill-4w', name: { en: 'Infill – within 4 weeks', zh: '回补 · 4 周内' }, extra: true, group: INFILL, noRemoval: true },
-      { id: 'removal', name: { en: 'Lash removal (lashes done elsewhere)', zh: '卸睫毛（非本店嫁接）' }, extra: true, group: REMOVAL, addon: true, alone: true },
+      { id: 'styled', name: { en: 'Signature set', zh: '造型款' }, group: FULL_SET },
+      { id: 'bottom-natural', name: { en: 'Lower lashes – natural', zh: '下睫毛 · 自然' }, extra: true, group: BOTTOM, addon: true },
+      { id: 'bottom-full', name: { en: 'Lower lashes – full', zh: '下睫毛 · 浓密' }, extra: true, group: BOTTOM, addon: true },
+      { id: 'infill-2w', name: { en: '2-week infill', zh: '回补 · 2 周内' }, extra: true, group: INFILL, noRemoval: true },
+      { id: 'infill-3w', name: { en: '3-week infill', zh: '回补 · 3 周内' }, extra: true, group: INFILL, noRemoval: true },
+      { id: 'infill-4w', name: { en: '4-week infill', zh: '回补 · 4 周内' }, extra: true, group: INFILL, noRemoval: true },
+      { id: 'removal', name: { en: 'Foreign lash removal', zh: '卸睫毛（非本店嫁接）' }, extra: true, group: REMOVAL, addon: true, alone: true },
     ],
   },
   {
